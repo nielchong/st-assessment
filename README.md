@@ -3,7 +3,7 @@
 
 # Running
 1) From the CLI, navigate to the directory with the jar file
-2) Run the command: java -jar target/ste-0.0.1-SNAPSHOT.jar
+2) Run the command: java -jar ste-0.0.1-SNAPSHOT.jar
 3) Visit http://localhost:8080 on browser
 
 # Code Repository
